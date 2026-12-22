@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/yaswanthchowdary09/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0485-max-consecutive-ones](https://github.com/yaswanthchowdary09/leetcode/tree/master/0485-max-consecutive-ones) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/yaswanthchowdary09/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 ## Binary Search
 |  |
