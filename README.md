@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/yaswanthchowdary09/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0118-pascals-triangle](https://github.com/yaswanthchowdary09/leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/yaswanthchowdary09/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0268-missing-number](https://github.com/yaswanthchowdary09/leetcode/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/yaswanthchowdary09/leetcode/tree/master/0485-max-consecutive-ones) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/yaswanthchowdary09/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
@@ -47,4 +48,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0118-pascals-triangle](https://github.com/yaswanthchowdary09/leetcode/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/yaswanthchowdary09/leetcode/tree/master/0119-pascals-triangle-ii) |
 <!---LeetCode Topics End-->
