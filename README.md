@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/yaswanthchowdary09/leetcode/tree/master/0013-roman-to-integer) |
+| [2299-strong-password-checker-ii](https://github.com/yaswanthchowdary09/leetcode/tree/master/2299-strong-password-checker-ii) |
 | [3941-password-strength](https://github.com/yaswanthchowdary09/leetcode/tree/master/3941-password-strength) |
 ## Array
 |  |
