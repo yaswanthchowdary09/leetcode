@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0013-roman-to-integer](https://github.com/yaswanthchowdary09/leetcode/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/yaswanthchowdary09/leetcode/tree/master/0268-missing-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/yaswanthchowdary09/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [3158-find-the-xor-of-numbers-which-appear-twice](https://github.com/yaswanthchowdary09/leetcode/tree/master/3158-find-the-xor-of-numbers-which-appear-twice) |
 | [3941-password-strength](https://github.com/yaswanthchowdary09/leetcode/tree/master/3941-password-strength) |
 ## Math
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/yaswanthchowdary09/leetcode/tree/master/0013-roman-to-integer) |
+| [0387-first-unique-character-in-a-string](https://github.com/yaswanthchowdary09/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [2299-strong-password-checker-ii](https://github.com/yaswanthchowdary09/leetcode/tree/master/2299-strong-password-checker-ii) |
 | [3941-password-strength](https://github.com/yaswanthchowdary09/leetcode/tree/master/3941-password-strength) |
 ## Array
@@ -73,4 +75,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/yaswanthchowdary09/leetcode/tree/master/0075-sort-colors) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/yaswanthchowdary09/leetcode/tree/master/0387-first-unique-character-in-a-string) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/yaswanthchowdary09/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
