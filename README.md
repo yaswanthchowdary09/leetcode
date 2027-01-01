@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/yaswanthchowdary09/leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0075-sort-colors](https://github.com/yaswanthchowdary09/leetcode/tree/master/0075-sort-colors) |
 | [0118-pascals-triangle](https://github.com/yaswanthchowdary09/leetcode/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/yaswanthchowdary09/leetcode/tree/master/0119-pascals-triangle-ii) |
 | [0268-missing-number](https://github.com/yaswanthchowdary09/leetcode/tree/master/0268-missing-number) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/yaswanthchowdary09/leetcode/tree/master/0075-sort-colors) |
 | [0268-missing-number](https://github.com/yaswanthchowdary09/leetcode/tree/master/0268-missing-number) |
 ## Dynamic Programming
 |  |
@@ -59,4 +61,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2582-pass-the-pillow](https://github.com/yaswanthchowdary09/leetcode/tree/master/2582-pass-the-pillow) |
 | [3178-find-the-child-who-has-the-ball-after-k-seconds](https://github.com/yaswanthchowdary09/leetcode/tree/master/3178-find-the-child-who-has-the-ball-after-k-seconds) |
+## Two Pointers
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/yaswanthchowdary09/leetcode/tree/master/0075-sort-colors) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/yaswanthchowdary09/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/yaswanthchowdary09/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
